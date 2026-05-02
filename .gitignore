@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Loguri si carantina (date personale)
+logs.txt
+quarantine/*
+!quarantine/README.txt

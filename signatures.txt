@@ -1,0 +1,18 @@
+# SpikeAV Mini - Fisier de semnaturi
+# Adauga hash-uri MD5 (32 caractere hex) sau nume exacte de fisiere suspecte
+# Liniile care incep cu # sunt ignorate
+
+# ── Nume suspecte ──────────────────────────────────────────
+eicar.com
+eicar.com.txt
+test_virus.exe
+malware_sample.exe
+keylogger.exe
+trojan.exe
+ransomware.exe
+cryptolocker.exe
+worm.exe
+
+# ── Hash-uri MD5 (exemple) ─────────────────────────────────
+# Hash-ul testului EICAR standard
+44d88612fea8a8f36de82e1278abb02f
